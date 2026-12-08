@@ -1,0 +1,37 @@
+name: firoza_checklist
+description: "ফিরোজা এন্টারপ্রাইজ — অ্যাকাউন্টেন্ট, ম্যানেজার ও অডিটরের দৈনিক কাজের চেকলিস্ট অ্যাপ"
+publish_to: "none"
+version: 1.1.0+2
+
+environment:
+  sdk: ^3.4.0
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+  pdf: ^3.11.1
+  printing: ^5.13.1
+  signature: ^5.5.0
+  share_plus: ^9.0.0
+  file_picker: ^8.0.0
+  flutter_local_notifications: ^17.2.3
+  timezone: ^0.9.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/fonts/HindSiliguri-Regular.ttf
+    - assets/fonts/HindSiliguri-Bold.ttf
+  fonts:
+    - family: Hind Siliguri
+      fonts:
+        - asset: assets/fonts/HindSiliguri-Regular.ttf
+        - asset: assets/fonts/HindSiliguri-Bold.ttf
+          weight: 700
